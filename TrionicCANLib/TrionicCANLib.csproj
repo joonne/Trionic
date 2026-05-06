@@ -126,6 +126,7 @@
     <Compile Include="CAN\CANListener.cs" />
     <Compile Include="CAN\CANMessage.cs" />
     <Compile Include="CAN\CANUSBDevice.cs" />
+    <Compile Include="CAN\CANUSBNativeDevice.cs" />
     <Compile Include="CAN\ICANDevice.cs" />
     <Compile Include="CAN\ICANListener.cs" />
     <Compile Include="CAN\Just4TrionicDevice.cs" />

@@ -137,6 +137,10 @@ namespace TrionicCANLib.API
                 {
                     return J2534CANDevice.GetAdapterNames();
                 }
+                else if (adapterType == CANBusAdapter.CANUSB_NATIVE)
+                {
+                    return CANUSBNativeDevice.GetAdapterNames();
+                }
             }
             catch(Exception ex)
             {

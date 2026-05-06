@@ -73,6 +73,10 @@ namespace TrionicCANLib.API
             {
                 canUsbDevice = new J2534CANDevice();
             }
+            else if (adapterType == CANBusAdapter.CANUSB_NATIVE)
+            {
+                canUsbDevice = new CANUSBNativeDevice();
+            }
 
             if (canUsbDevice != null)
             {
